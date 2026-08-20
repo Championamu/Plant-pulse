@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Plant Pulse</string>
+    <string name="tagline">Smart Plant Doctor</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_diagnose">Diagnose</string>
+    <string name="nav_care">Care Tips</string>
+    <string name="nav_history">History</string>
+
+    <!-- Home -->
+    <string name="home_welcome">How is your plant feeling today?</string>
+    <string name="home_scan_cta">Diagnose a leaf</string>
+    <string name="home_scan_hint">Take a photo of a leaf and get an instant, on-device diagnosis</string>
+    <string name="home_scans_label">Scans so far</string>
+    <string name="home_quick_care">Care tips</string>
+    <string name="home_quick_care_sub">Watering, light &amp; disease prevention</string>
+    <string name="home_quick_history">Diagnosis history</string>
+    <string name="home_quick_history_sub">Review past scans and treatments</string>
+    <string name="home_privacy_note">Diagnosis runs entirely on your device — no photos ever leave your phone.</string>
+
+    <!-- Diagnose -->
+    <string name="diagnose_title">Scan a plant</string>
+    <string name="diagnose_subtitle">Photograph a single, well-lit leaf against a plain background for the best result.</string>
+    <string name="diagnose_take_photo">Take a photo</string>
+    <string name="diagnose_pick_gallery">Choose from gallery</string>
+    <string name="diagnose_analyzing">Analyzing leaf…</string>
+    <string name="diagnose_tip_1">Fill the frame with one leaf</string>
+    <string name="diagnose_tip_2">Use natural, even lighting</string>
+    <string name="diagnose_tip_3">Avoid shadows and motion blur</string>
+
+    <!-- Detail / result -->
+    <string name="detail_confidence">Confidence</string>
+    <string name="detail_symptoms">Symptoms</string>
+    <string name="detail_treatment">Treatment</string>
+    <string name="detail_prevention">Prevention</string>
+    <string name="detail_scan_another">Scan another leaf</string>
+    <string name="detail_delete">Delete</string>
+    <string name="detail_low_confidence">Low confidence — make sure the leaf is in focus and fills the frame, then try again.</string>
+    <string name="detail_healthy_badge">Looks healthy</string>
+    <string name="detail_disease_badge">Disease detected</string>
+
+    <!-- History -->
+    <string name="history_title">Diagnosis history</string>
+    <string name="history_empty">No scans yet.\nDiagnose your first leaf to get started.</string>
+    <string name="history_delete_confirm">Delete this record?</string>
+    <string name="history_item_delete">Delete record</string>
+
+    <!-- Care tips -->
+    <string name="care_title">Plant care tips</string>
+    <string name="care_subtitle">Simple habits that keep plants healthy and disease-resistant.</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="camera_permission_denied">Camera permission is needed to take a photo.</string>
+    <string name="error_processing_image">Could not process that image. Please try another one.</string>
+    <string name="error_inference">The leaf analysis failed. Please try again.</string>
+    <string name="unknown_plant">Unknown plant</string>
+    <string name="detail_none">None observed.</string>
+    <string name="percent_format">%1$d%%</string>
+</resources>
