@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand greens -->
+    <color name="primary">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+    <color name="primary_light">#66BB6A</color>
+    <color name="primary_container">#A5D6A7</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#0A2E0E</color>
+
+    <color name="secondary">#00897B</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="surface">#F7FBF4</color>
+    <color name="on_surface">#1B2B1C</color>
+    <color name="surface_variant">#E1EDDD</color>
+    <color name="on_surface_variant">#41523F</color>
+    <color name="background">#FDFFFB</color>
+    <color name="outline">#74846E</color>
+
+    <color name="leaf_light">#E8F5E9</color>
+    <color name="amber">#F9A825</color>
+    <color name="error">#C62828</color>
+
+    <!-- Adaptive icon background -->
+    <color name="ic_launcher_background">#2E7D32</color>
+</resources>
